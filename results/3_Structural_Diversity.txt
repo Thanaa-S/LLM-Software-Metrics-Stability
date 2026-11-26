@@ -1,0 +1,170 @@
+--- Cell 1, output 1 (stream) ---
+Mounted at /content/drive
+===========================================================================
+SEARCHING FOR REQUIRED FILES
+===========================================================================
+
+AST file:
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/Parameterized_Experiments/Qwen7B_4bit_500x5/08_Structural_Diversity/AST_structural_similarity_2500.csv
+
+Behavior-preserving file:
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/Parameterized_Experiments/Qwen7B_4bit_500x5/04_Metrics/Qwen7B_4bit_500x5_behavior_preserving_metrics.csv
+
+Output directory:
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/Parameterized_Experiments/Qwen7B_4bit_500x5/08_Structural_Diversity/Final_Near_Identical_Analysis
+
+===========================================================================
+FILES LOADED
+===========================================================================
+AST rows: 2500
+Behavior-preserving rows: 1831
+
+Matched behavior-preserving rewrites: 1831
+
+===========================================================================
+AST AVAILABILITY
+===========================================================================
+Behavior-preserving rewrites: 1831
+Usable with both AST measures: 1831
+Missing AST comparisons: 0
+
+===========================================================================
+STRUCTURAL SIMILARITY SUMMARY
+===========================================================================
+
+AST_dump_similarity
+  N      = 1831
+  Mean   = 0.8712
+  Std    = 0.1284
+  Min    = 0.2215
+  Q1     = 0.8274
+  Median = 0.9132
+  Q3     = 0.9590
+  Max    = 1.0000
+
+AST_node_similarity
+  N      = 1831
+  Mean   = 0.8418
+  Std    = 0.1450
+  Min    = 0.3357
+  Q1     = 0.7562
+  Median = 0.8788
+  Q3     = 0.9560
+  Max    = 1.0000
+
+===========================================================================
+EXACT STRUCTURAL DUPLICATES
+===========================================================================
+Exact normalized-AST duplicates: 21/1831 (1.15%)
+Non-identical normalized ASTs: 1810/1831 (98.85%)
+
+===========================================================================
+NEAR-IDENTICAL SENSITIVITY ANALYSIS
+===========================================================================
+
+Threshold = 0.90
+  Exact duplicates        : 21/1831 (1.15%)
+  Near-identical          : 749/1831 (40.91%)
+  Exact OR near-identical : 770/1831 (42.05%)
+  Below threshold         : 1061/1831 (57.95%)
+
+Threshold = 0.95
+  Exact duplicates        : 21/1831 (1.15%)
+  Near-identical          : 405/1831 (22.12%)
+  Exact OR near-identical : 426/1831 (23.27%)
+  Below threshold         : 1405/1831 (76.73%)
+
+Threshold = 0.98
+  Exact duplicates        : 21/1831 (1.15%)
+  Near-identical          : 169/1831 (9.23%)
+  Exact OR near-identical : 190/1831 (10.38%)
+  Below threshold         : 1641/1831 (89.62%)
+
+Threshold = 0.99
+  Exact duplicates        : 21/1831 (1.15%)
+  Near-identical          : 65/1831 (3.55%)
+  Exact OR near-identical : 86/1831 (4.70%)
+  Below threshold         : 1745/1831 (95.30%)
+
+===========================================================================
+AGREEMENT BETWEEN AST MEASURES
+===========================================================================
+
+Threshold = 0.90
+  Both high      : 770
+  Dump only high : 251
+  Node only high : 37
+  Neither high   : 773
+
+Threshold = 0.95
+  Both high      : 426
+  Dump only high : 154
+  Node only high : 85
+  Neither high   : 1166
+
+Threshold = 0.98
+  Both high      : 190
+  Dump only high : 37
+  Node only high : 142
+  Neither high   : 1462
+
+Threshold = 0.99
+  Both high      : 86
+  Dump only high : 7
+  Node only high : 195
+  Neither high   : 1543
+
+===========================================================================
+RELATIONSHIP BETWEEN AST MEASURES
+===========================================================================
+Pearson correlation : 0.8317
+Spearman correlation: 0.8872
+
+===========================================================================
+PROGRAM-LEVEL COVERAGE AT 0.98
+===========================================================================
+Programs represented overall: 463
+Programs with >=1 exact duplicate: 14
+Programs with >=1 non-exact rewrite where BOTH similarities >=0.98: 84
+Programs with >=1 exact OR very-high-similarity rewrite: 95
+
+===========================================================================
+FINAL SENSITIVITY TABLE
+===========================================================================
+ Threshold  Exact_N  Exact_percent  Near_identical_N  Near_identical_percent  Exact_or_near_N  Exact_or_near_percent  Below_threshold_N  Below_threshold_percent
+      0.90       21           1.15               749                   40.91              770                  42.05               1061                    57.95
+      0.95       21           1.15               405                   22.12              426                  23.27               1405                    76.73
+      0.98       21           1.15               169                    9.23              190                  10.38               1641                    89.62
+      0.99       21           1.15                65                    3.55               86                   4.70               1745                    95.30
+
+===========================================================================
+FINAL REPORT
+===========================================================================
+Behavior-preserving rewrites analyzed: 1831
+Programs represented: 463
+Exact normalized-AST duplicates: 21/1831 (1.15%)
+
+AST-dump similarity:
+  Mean   = 0.8712
+  Median = 0.9132
+
+AST-node similarity:
+  Mean   = 0.8418
+  Median = 0.8788
+
+Spearman correlation between AST measures: 0.8872
+
+At the conservative 0.98 sensitivity condition:
+  Near-identical (non-exact): 169 (9.23%)
+  Exact + near-identical: 190 (10.38%)
+  Below condition: 1641 (89.62%)
+
+FILES SAVED:
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/Parameterized_Experiments/Qwen7B_4bit_500x5/08_Structural_Diversity/Final_Near_Identical_Analysis/Near_Identical_Sensitivity.csv
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/Parameterized_Experiments/Qwen7B_4bit_500x5/08_Structural_Diversity/Final_Near_Identical_Analysis/Very_High_Similarity_098.csv
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/Parameterized_Experiments/Qwen7B_4bit_500x5/08_Structural_Diversity/Final_Near_Identical_Analysis/Behavior_Preserving_AST_1831.csv
+
+===========================================================================
+✓ ANALYSIS COMPLETE
+===========================================================================
+Multiple similarity thresholds were reported instead of relying on one cutoff.

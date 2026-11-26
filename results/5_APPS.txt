@@ -1,0 +1,91 @@
+--- Cell 1, output 1 (stream) ---
+[?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/527.3 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m [32m522.2/527.3 kB[0m [31m16.6 MB/s[0m eta [36m0:00:01[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m527.3/527.3 kB[0m [31m9.6 MB/s[0m eta [36m0:00:00[0m
+[?25h[?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/177.6 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m177.6/177.6 kB[0m [31m8.5 MB/s[0m eta [36m0:00:00[0m
+[?25h[?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/116.3 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m116.3/116.3 kB[0m [31m4.2 MB/s[0m eta [36m0:00:00[0m
+[?25h[?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/146.7 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m146.7/146.7 kB[0m [31m5.5 MB/s[0m eta [36m0:00:00[0m
+[?25h[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+gcsfs 2025.12.0 requires fsspec==2025.12.0, but you have fsspec 2024.6.1 which is incompatible.[0m[31m
+[0mInstallation complete.
+
+
+--- Cell 2, output 1 (display_data) ---
+Downloading builder script:   0%|          | 0.00/4.95k [00:00<?, ?B/s]
+
+--- Cell 2, output 2 (display_data) ---
+Downloading readme:   0%|          | 0.00/5.63k [00:00<?, ?B/s]
+
+--- Cell 2, output 3 (display_data) ---
+Downloading data:   0%|          | 0.00/107M [00:00<?, ?B/s]
+
+--- Cell 2, output 4 (display_data) ---
+Downloading data:   0%|          | 0.00/1.29G [00:00<?, ?B/s]
+
+--- Cell 2, output 5 (stream) ---
+Error while downloading from https://huggingface.co/datasets/codeparrot/apps/resolve/main/test.jsonl: The read operation timed out
+Trying to resume download...
+WARNING:huggingface_hub.file_download:Error while downloading from https://huggingface.co/datasets/codeparrot/apps/resolve/main/test.jsonl: The read operation timed out
+Trying to resume download...
+
+
+--- Cell 2, output 6 (display_data) ---
+Generating train split: 0 examples [00:00, ? examples/s]
+
+--- Cell 2, output 7 (display_data) ---
+Generating test split: 0 examples [00:00, ? examples/s]
+
+--- Cell 2, output 8 (stream) ---
+======================================================================
+ORIGINAL APPS TEST SPLIT
+======================================================================
+Total problems: 5000
+
+======================================================================
+USABLE PROGRAM POOL
+======================================================================
+Usable problems: 3765
+
+Difficulty distribution:
+              Usable_Programs  Proportion  Percentage
+difficulty                                           
+introductory              728      0.1934     19.3360
+interview                2727      0.7243     72.4303
+competition               310      0.0823      8.2337
+
+======================================================================
+PROPORTIONAL STRATIFIED ALLOCATION
+======================================================================
+              Usable_Programs  Percentage  Exact_N_for_500  Final_Sample_N
+difficulty                                                                
+introductory              728     19.3360          96.6799              97
+interview                2727     72.4303         362.1514             362
+competition               310      8.2337          41.1687              41
+
+Allocated total: 500
+
+======================================================================
+FINAL SAMPLE VERIFICATION
+======================================================================
+Sample size: 500
+
+Final difficulty counts:
+difficulty
+introductory     97
+interview       362
+competition      41
+Name: count, dtype: int64
+
+Final difficulty percentages:
+difficulty
+introductory    19.4
+interview       72.4
+competition      8.2
+Name: count, dtype: float64
+
+======================================================================
+VERIFICATION PASSED
+Usable pool: 3,765
+728 introductory -> 97 sampled
+2,727 interview    -> 362 sampled
+310 competition    -> 41 sampled
+Total sample       -> 500
+======================================================================

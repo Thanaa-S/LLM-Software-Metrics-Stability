@@ -1,0 +1,245 @@
+--- Cell 1, output 1 (stream) ---
+Mounted at /content/drive
+Results folder:
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment
+
+1. Loading APPS...
+
+
+--- Cell 1, output 2 (stream) ---
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+
+--- Cell 1, output 3 (display_data) ---
+test.jsonl: reconstructing file:   0%|          |  0.00B / 1.29GB            
+
+--- Cell 1, output 4 (display_data) ---
+test.jsonl: downloading bytes:           |  0.00B            
+
+--- Cell 1, output 5 (display_data) ---
+Generating test split: 0 examples [00:00, ? examples/s]
+
+--- Cell 1, output 6 (stream) ---
+   Total APPS problems: 5000
+   Problems with solutions + tests: 3765
+   Original sample: 500
+
+2. Validating original sample...
+   Checked 50/500 | PASS=48 | Need replacement=2
+   Checked 100/500 | PASS=96 | Need replacement=4
+   Checked 150/500 | PASS=144 | Need replacement=6
+   Checked 200/500 | PASS=193 | Need replacement=7
+   Checked 250/500 | PASS=240 | Need replacement=10
+   Checked 300/500 | PASS=286 | Need replacement=14
+   Checked 350/500 | PASS=333 | Need replacement=17
+   Checked 400/500 | PASS=381 | Need replacement=19
+   Checked 450/500 | PASS=427 | Need replacement=23
+   Checked 500/500 | PASS=477 | Need replacement=23
+
+   Valid original: 477
+   Need replacement: 23
+   Replacement targets: {'interview': 16, 'competition': 5, 'introductory': 2}
+
+3. Finding validated replacements...
+
+   interview: need 16
+      1/16 ID=0 solution=0
+      2/16 ID=1 solution=0
+      3/16 ID=2 solution=0
+      4/16 ID=3 solution=0
+      5/16 ID=4 solution=1
+      6/16 ID=5 solution=0
+      7/16 ID=6 solution=0
+      8/16 ID=7 solution=0
+      9/16 ID=8 solution=0
+      10/16 ID=9 solution=0
+      11/16 ID=10 solution=0
+      12/16 ID=11 solution=1
+      13/16 ID=12 solution=0
+      14/16 ID=13 solution=0
+      15/16 ID=14 solution=0
+      16/16 ID=15 solution=1
+
+   competition: need 5
+      1/5 ID=3689 solution=0
+      2/5 ID=3690 solution=0
+      3/5 ID=3691 solution=0
+      4/5 ID=3693 solution=1
+      5/5 ID=3695 solution=0
+
+   introductory: need 2
+      1/2 ID=4001 solution=0
+      2/2 ID=4002 solution=0
+
+4. FINAL VALIDATED DATASET
+============================================================
+Total programs: 500
+Unique IDs: 500
+
+Difficulty distribution:
+difficulty
+interview       362
+introductory     97
+competition      41
+Name: count, dtype: int64
+
+Test type distribution:
+test_type
+standard_input    495
+call_based          5
+Name: count, dtype: int64
+
+Missing code: 0
+Duplicate IDs: 0
+
+============================================================
+✓ SUCCESS — FINAL DATASET = 500 PROGRAMS
+✓ Files saved permanently to Google Drive
+✓ /content/drive/MyDrive/Software_Metrics_LLM_Experiment/APPS_final_validated_baseline_500.csv
+✓ /content/drive/MyDrive/Software_Metrics_LLM_Experiment/APPS_replaced_original_problems.csv
+✓ /content/drive/MyDrive/Software_Metrics_LLM_Experiment/APPS_replacement_problems.csv
+============================================================
+
+
+--- Cell 2, output 1 (stream) ---
+  Preparing metadata (setup.py) ... [?25l[?25hdone
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m52.8/52.8 kB[0m [31m1.8 MB/s[0m eta [36m0:00:00[0m
+[?25h  Building wheel for cognitive-complexity (setup.py) ... [?25l[?25hdone
+Python: 3.13.15
+Radon: 6.0.1
+cognitive-complexity: 1.3.0
+Processed 50/500
+Processed 100/500
+Processed 150/500
+Processed 200/500
+Processed 250/500
+Processed 300/500
+Processed 350/500
+Processed 400/500
+Processed 450/500
+Processed 500/500
+
+==============================================
+FINAL SOFTWARE METRIC RESULTS
+==============================================
+
+Programs processed: 500
+Metric errors: 0
+
+Missing values:
+SLOC                    0
+CC                      0
+MI                      0
+Halstead_Volume         0
+Halstead_Difficulty     0
+Cognitive_Complexity    0
+dtype: int64
+
+Metric summary:
+          SLOC       CC       MI  Halstead_Volume  Halstead_Difficulty  \
+count  500.000  500.000  500.000          500.000              500.000   
+mean    22.134    7.800   62.228          224.761                4.322   
+std     18.545    6.907   12.771          352.612                2.912   
+min      2.000    1.000   25.350            0.000                0.000   
+25%     10.000    3.000   53.312           53.774                2.000   
+50%     17.000    6.000   61.213          128.464                3.894   
+75%     29.000   10.000   70.570          272.118                6.000   
+max    171.000   57.000  100.000         4671.121               23.641   
+
+       Cognitive_Complexity  
+count               500.000  
+mean                 13.078  
+std                  16.676  
+min                   0.000  
+25%                   3.000  
+50%                   8.000  
+75%                  17.000  
+max                 184.000  
+
+Programs with decision points: 471
+Programs with decisions but CC <= 1: 0
+
+==============================================
+✓ SUCCESS — METRICS CALCULATED FOR 500 PROGRAMS
+✓ Saved permanently to Google Drive:
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/APPS_original_500_FINAL_metrics.csv
+==============================================
+
+
+--- Cell 3, output 1 (stream) ---
+Figures folder:
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/Figures
+
+
+--- Cell 3, output 2 (display_data) ---
+<Figure size 700x500 with 1 Axes>
+
+--- Cell 3, output 3 (display_data) ---
+<Figure size 700x500 with 1 Axes>
+
+--- Cell 3, output 4 (display_data) ---
+<Figure size 700x500 with 1 Axes>
+
+--- Cell 3, output 5 (display_data) ---
+<Figure size 700x500 with 1 Axes>
+
+--- Cell 3, output 6 (display_data) ---
+<Figure size 700x500 with 1 Axes>
+
+--- Cell 3, output 7 (display_data) ---
+<Figure size 700x500 with 1 Axes>
+
+--- Cell 3, output 8 (display_data) ---
+<Figure size 700x500 with 1 Axes>
+
+--- Cell 3, output 9 (display_data) ---
+<Figure size 600x500 with 1 Axes>
+
+--- Cell 3, output 10 (display_data) ---
+<Figure size 600x500 with 1 Axes>
+
+--- Cell 3, output 11 (display_data) ---
+<Figure size 600x500 with 1 Axes>
+
+--- Cell 3, output 12 (display_data) ---
+<Figure size 600x500 with 1 Axes>
+
+--- Cell 3, output 13 (display_data) ---
+<Figure size 600x500 with 1 Axes>
+
+--- Cell 3, output 14 (display_data) ---
+<Figure size 600x500 with 1 Axes>
+
+--- Cell 3, output 15 (display_data) ---
+<Figure size 900x700 with 2 Axes>
+
+--- Cell 3, output 16 (stream) ---
+
+==============================================
+✓ BASELINE VISUALIZATIONS COMPLETED
+✓ 14 figures saved at 300 DPI
+✓ Figures folder:
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/Figures
+==============================================
+
+
+--- Cell 4, output 1 (stream) ---
+
+==============================================
+FINAL APPS TEST FILE CREATED
+==============================================
+Programs: 500
+Unique IDs: 500
+Total supplied tests: 18371
+IDs exactly match baseline: True
+
+Saved:
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/APPS_final_500_tests.jsonl
+
+==============================================
+✓ 500 TEST SETS SAVED
+✓ IDs MATCH FINAL BASELINE EXACTLY
+✓ TEST COUNTS VERIFIED
+✓ SAFE TO USE IN NEW EXPERIMENT
+==============================================

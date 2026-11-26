@@ -1,0 +1,18 @@
+# Dependency inventory from notebook imports/install commands
+# Colab provides google.colab and runtime-specific GPU libraries.
+# Notebook 5 separately installs datasets==2.21.0 and fsspec==2024.6.1.
+# Recorded output versions: Python 3.13.15, radon 6.0.1,
+# cognitive-complexity 1.3.0, PyTorch 2.11.0+cu128 (GPU),
+# transformers 5.17.0, bitsandbytes 0.50.2.
+numpy
+pandas
+matplotlib
+scipy
+datasets
+fsspec
+radon==6.0.1
+cognitive-complexity==1.3.0
+torch
+transformers
+accelerate
+bitsandbytes

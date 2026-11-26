@@ -1,0 +1,91 @@
+--- Cell 1, output 1 (stream) ---
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+==========================================================================================
+REPRODUCIBLE AST STRUCTURAL DIVERSITY
+==========================================================================================
+
+Baseline programs : 500
+Generated rewrites: 2500
+Valid rewrites    : 1831
+
+Matched original–rewrite pairs: 1831
+
+==========================================================================================
+AST PARSING VERIFICATION
+==========================================================================================
+Rows: 1831
+Original AST valid: 1831
+Rewrite AST valid : 1831
+Comparable pairs  : 1831
+
+==========================================================================================
+STRUCTURAL SIMILARITY SUMMARY
+==========================================================================================
+
+AST_dump_similarity
+N      = 1831
+Mean   = 0.8712
+Std    = 0.1284
+Min    = 0.2215
+Q1     = 0.8274
+Median = 0.9132
+Q3     = 0.9590
+Max    = 1.0000
+
+AST_node_similarity
+N      = 1831
+Mean   = 0.8418
+Std    = 0.1450
+Min    = 0.3357
+Q1     = 0.7562
+Median = 0.8788
+Q3     = 0.9560
+Max    = 1.0000
+
+==========================================================================================
+EXACT NORMALIZED-AST DUPLICATES
+==========================================================================================
+21/1831 (1.15%)
+
+==========================================================================================
+THRESHOLD SENSITIVITY
+==========================================================================================
+Threshold >= 0.90: 770/1831 (42.05%)
+Threshold >= 0.95: 426/1831 (23.27%)
+Threshold >= 0.98: 190/1831 (10.38%)
+Threshold >= 0.99: 86/1831 (4.70%)
+
+==========================================================================================
+RELATIONSHIP BETWEEN AST MEASURES
+==========================================================================================
+Pearson  = 0.8317
+Spearman = 0.8872
+
+==========================================================================================
+FINAL REPRODUCIBLE AST REPORT
+==========================================================================================
+Behavior-preserving rewrites : 1831
+AST-comparable rewrites      : 1831
+Programs represented         : 463
+
+Exact normalized-AST duplicates: 21/1831 (1.15%)
+
+AST-dump mean similarity: 0.8712
+AST-node mean similarity: 0.8418
+
+Threshold results:
+ Threshold  Both_AST_Measures_N  Both_AST_Measures_Percent
+      0.90                  770                  42.053523
+      0.95                  426                  23.265975
+      0.98                  190                  10.376843
+      0.99                   86                   4.696887
+
+Files saved:
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/Parameterized_Experiments/Qwen7B_4bit_500x5/14_Reproducible_AST_Structural_Diversity/Reproducible_AST_Behavior_Preserving_1831.csv
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/Parameterized_Experiments/Qwen7B_4bit_500x5/14_Reproducible_AST_Structural_Diversity/Reproducible_AST_Summary.csv
+/content/drive/MyDrive/Software_Metrics_LLM_Experiment/Parameterized_Experiments/Qwen7B_4bit_500x5/14_Reproducible_AST_Structural_Diversity/Reproducible_AST_Threshold_Sensitivity.csv
+
+==========================================================================================
+✓ COMPLETE
+Existing analysis files were NOT modified.
+==========================================================================================
